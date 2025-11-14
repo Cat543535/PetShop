@@ -1,0 +1,5 @@
+{
+  "name": "PetShop",
+  "description": "An online store for pet supplies, primarily for cats and dogs. It features a product catalog, user registration and authentication, a shopping cart, and an admin panel for managing the store.",
+  "requestFramePermissions": []
+}
