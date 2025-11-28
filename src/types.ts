@@ -1,20 +1,28 @@
+export interface Category {
+  id: number;
+  name: string;
+}
+
 export interface Product {
   id: number;
   name: string;
-  category: 'cat' | 'dog';
-  price: number;
-  oldPrice?: number;
-  rating: number;
-  imageUrl: string;
-  brand: string;
-  age: 'puppy' | 'adult' | 'senior';
   description: string;
+  price: number;
+  imageUrl: string;
+  stockQuantity: number;
+  category: Category;
+
+
+  oldPrice?: number;
+  rating?: number;
+  brand?: string;
+  age?: 'puppy' | 'adult' | 'senior';
 }
 
 export interface User {
   id: number;
   email: string;
-  role: 'CLIENT' | 'ADMIN';
+  role: 'USER' | 'ADMIN';
 }
 
 export interface CartItem {
